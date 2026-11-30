@@ -1,0 +1,29 @@
+# deps / build
+node_modules
+.next
+*.tsbuildinfo
+next-env.d.ts
+.notify/
+
+# secrets / local config
+.env*
+!.env.local.example
+mobile_app/android/app/google-services.json
+mobile_app/android/key.properties
+*.jks
+*.keystore
+settings.dat
+.claude/
+
+# logs / junk
+*.log
+.DS_Store
+msedgewebview2.dxvk-cache
+*.bak
+
+# MT5 / EA files (not part of website/app)
+ea_backup/
+OnlyTrail_Straddle/
+GoldStraddle_5Lakh/
+vps_download/
+deploy/
